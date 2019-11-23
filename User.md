@@ -10,7 +10,10 @@
 |Content-type|application/json|
 
 **Response Data:**
+
   1.1. Success
+
+
 |Code|Description|Example|
 |-|-|-|
 |200|Return information of an user except password_hashed|```data: { "username": "admin",
