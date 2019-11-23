@@ -16,5 +16,4 @@
 
 |Code|Description|Example|
 |-|-|-|
-|200|Return information of an user except password_hashed|`data: {` <br/> `  "username": "admin",`<br/> `  "email": "admin@easy-event.dev",`<br/>`  "phone_number": "+84123456789",`<br/>`  "full_name": "Adminstrator",`<br/> ` 
- "account_type": "admin" }`|
+|200|Return information of <br/>an user except password_hashed|`"data":{`<br/>`"username": "nam001",`<br/>`"email": "nam+001@namdaoduy.dev",`<br/>`"phone_number": "+8412312312312",`<br/>`"full_name": "",`<br/>`"account_type": "normal"}`|
