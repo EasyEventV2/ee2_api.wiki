@@ -30,7 +30,7 @@
 
 |Code|Description|Message|Data|
 |-|-|-|-|
-|405|General purpose, <br/> for requests that call an API with method that isn't allowed|`Method Not Allowed`|None|
+|405|General purpose, <br/> for requests that call an API with method that isn't allowed|`The {req.method} for {req.originalUrl} is not allowed`|None|
 
 ## 6. Error 500: Internal Server Error
 
