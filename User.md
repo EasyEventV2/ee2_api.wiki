@@ -14,7 +14,18 @@
 |-|-|
 |200|Return information of <br/>an user except password_hashed|
 
-  Example:
+  Example data:
+```
+{
+    "data": {
+        "username": "admin",
+        "email": "admin@easy-event.net",
+        "phone_number": "+84123456789",
+        "full_name": "Admin Z",
+        "account_type": "admin"
+    }
+}
+```
 
 ## 2. Get list events by user's id
 
@@ -33,4 +44,28 @@
 |-|-|
 |200|Return list events that associate with <br/>an user|
 
-  Example:
+  Example data:
+```
+{
+    "data": [
+        {
+            "event": {
+                "contact": {
+                    "phone_number": "+84123123123",
+                    "email": "googleio@gmail.com",
+                    "facebook": "fb.com/io",
+                    "website": "google.com"
+                },
+                "category": [
+                    <categoryIds>
+                ],
+                "_id": <eventId>,
+                "name": "Google I/O",
+                "description": "Powered by Google",
+                "start_time": "2016-05-18T16:00:00.000Z",
+                "end_time": "2016-05-19T16:00:00.000Z"
+            }
+        }
+    ]
+}
+```
