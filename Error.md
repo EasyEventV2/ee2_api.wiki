@@ -26,13 +26,7 @@
 |40400|General purpose, <br/> usually for requests that call an API that doesn't exist|`Not Found`|None|
 |40401|Can't found user by given Id|`User Not Found`|None|
 
-## 5. Error 405: Method Not Allowed
-
-|Code|Description|Message|Data|
-|-|-|-|-|
-|405|General purpose, <br/> for requests that call an API with method that isn't allowed|`The {req.method} for {req.originalUrl} is not allowed`|None|
-
-## 6. Error 500: Internal Server Error
+## 5. Error 500: Internal Server Error
 
 |Code|Description|Message|Data|
 |-|-|-|-|
