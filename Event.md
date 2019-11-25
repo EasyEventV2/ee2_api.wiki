@@ -11,6 +11,7 @@
 **Response Data:**
 
 |Code|Description|
+|-|-|
 |200|Return information of event by given Id|
 
   Example:
