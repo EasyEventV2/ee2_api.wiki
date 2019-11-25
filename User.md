@@ -29,22 +29,16 @@
 
 |Code|Description|Example|
 |-|-|-|
-|200|Return list events that associate with <br/>an user|```[
-        {
-            "event": {
-                "contact": {
-                    "phone_number": "+84123123123",
-                    "email": "googleio@gmail.com",
-                    "facebook": "fb.com/io",
-                    "website": "google.com"
-                },
-                "category": [
-                    "5daef1080e604dd62340ef97"
-                ],
-                "_id": "5daeec120e604dd62340ef8a",
-                "name": "Google I/O Extends Hanoi 2020",
-                "description": "Su kien chan vl",
-                "start_time": "2016-05-18T16:00:00.000Z",
-                "end_time": "2016-05-19T16:00:00.000Z"
-            }
-        }```|
+|200|Return list events that associate with <br/>an user|```[{"event": {
+"contact":{
+"phone_number":"+84123123123",
+"email": "googleio@gmail.com",
+ "facebook": "fb.com/io",
+"website": "google.com"},
+"category": ["5daef1080e604dd62340ef97"],
+"_id": "5daeec120e604dd62340ef8a",
+"name": "Google I/O Extends Hanoi 2020",
+"description": "Su kien chan vl",
+"start_time": "2016-05-18T16:00:00.000Z",
+"end_time": "2016-05-19T16:00:00.000Z"}
+}]```|
