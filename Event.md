@@ -1,6 +1,7 @@
 ## 1. Get details of an event
 
 **Endpoint:** `GET /events/{eventId}`
+
 **Query:** `p={number}` (pagination)
   - default: `p=1`
 
