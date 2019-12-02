@@ -13,9 +13,10 @@
 
 **Response Data:**
 
-|Code|Description|Example|
-|-|-|-|
+|Code|Description|
+|-|-|
 |200|Return information of event by given Id|
+*Example response body:*
 ```
 "data": {
         "totalPages": 6,
