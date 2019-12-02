@@ -17,7 +17,7 @@
 |-|-|
 |200|Return information of event by given Id|
 
-  Data response fields:
+  **Response body**:
   - `totalPages`: number of pages with pagination
   - `currentPage`: current page on pagination
   - `itemsPerPage`: number of item per page
