@@ -14,7 +14,7 @@
 |-|-|
 |200|Return information of <br/>an user except password_hashed|
 
-  Example data:
+  *Example response body:*
 ```
 {
     "data": {
@@ -44,7 +44,7 @@
 |-|-|
 |200|Return list events that associate with <br/>an user|
 
-  Example data:
+  *Example response body:*
 ```
 {
     "data": [
