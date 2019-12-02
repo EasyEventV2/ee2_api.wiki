@@ -22,6 +22,4 @@
   - `currentPage`: current page on pagination
   - `itemsPerPage`: number of item per page
   - `totalItems`: total items
-  - `showingFrom`: first item's index on a page
-  - `currentTotals`: number of items on current page
   - `itemsList`: `{Array}` list of items on current page
