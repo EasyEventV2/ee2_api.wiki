@@ -24,7 +24,8 @@
 |Code|Description|Message|Data|
 |-|-|-|-|
 |40400|General purpose, <br/> usually for requests that call an API that doesn't exist|`Not Found`|None|
-|40401|Can't found user by given Id|`User Not Found`|None|
+|40401|Can't find user by given Id|`User Not Found`|None|
+|40402|Pagination Error: Can't find page|`Page Not Found`|None|
 
 ## 5. Error 500: Internal Server Error
 
