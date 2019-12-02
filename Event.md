@@ -13,13 +13,45 @@
 
 **Response Data:**
 
-|Code|Description|
-|-|-|
+|Code|Description|Example|
+|-|-|-|
 |200|Return information of event by given Id|
-
-    **Response body**:
-  - `totalPages`: number of pages with pagination
-  - `currentPage`: current page on pagination
-  - `itemsPerPage`: number of item per page
-  - `totalItems`: total items
-  - `itemsList`: `{Array}` list of items on current page
+```
+"data": {
+        "totalPages": 6,
+        "currentPage": 6,
+        "itemsPerPage": 10,
+        "totalItems": 2,
+        "itemsList": [
+            {
+                "event": {
+                    "contact": {
+                        "phone_number": "+84123456789",
+                        "email": "example@easy-event",
+                        "facebook": "fb.com/ee2",
+                        "website": "ee.net"
+                    },
+                    "location": {
+                        "place": "Green Palace",
+                        "address": "20 Hai Ba Trung, Hanoi",
+                        "latitude": 21.021916,
+                        "longitude": 105.7840494
+                    },
+                    "category": [
+                        "5daef1080e604dd62340ef97"
+                    ],
+                    "name": "Google I/O Extended Hanoi 2020",
+                    "description": "Party Event",
+                    "start_time": <eventStartTime>,
+                    "end_time": <eventEndTime>
+                },
+                "users": [
+                    <userId>
+                ],
+                "name": <roleName>,
+                "role": <roleId>
+            },...
+        ]
+    }
+}
+```
