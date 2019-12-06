@@ -47,25 +47,32 @@
   *Example response body:*
 ```
 {
-    "data": [
-        {
-            "event": {
-                "contact": {
-                    "phone_number": "+84123123123",
-                    "email": "googleio@gmail.com",
-                    "facebook": "fb.com/io",
-                    "website": "google.com"
+    "data": {
+        "totalPages": 1,
+        "currentPage": 1,
+        "itemsPerPage": 10,
+        "totalItems": 3,
+        "itemsList": [
+            {
+                "event": {
+                    "_id": <event1Id>,
+                    "name": "EE1 Event",
+                    "start_time": "2020-05-18T16:00:00.000Z",
+                    "end_time": "2020-05-19T16:00:00.000Z"
                 },
-                "category": [
-                    <categoryIds>
+                "users": [
+                    <userId>
                 ],
-                "_id": <eventId>,
-                "name": "Google I/O",
-                "description": "Powered by Google",
-                "start_time": "2016-05-18T16:00:00.000Z",
-                "end_time": "2016-05-19T16:00:00.000Z"
+                "name": "admin",
+                "role": <roleId>
+            },
+            {
+                ...
+            },
+            {
+                ...
             }
-        }
-    ]
+        ]
+    }
 }
 ```
