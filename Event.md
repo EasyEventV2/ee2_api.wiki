@@ -19,23 +19,23 @@
 {
     "data": {
         "contact": {
-            "phone_number": "+84123123123",
-            "email": "googleio@gmail.com",
-            "facebook": "fb.com/io",
-            "website": "google.com"
+            "phone_number": "+84123456789",
+            "email": "event-admin@gmail.com",
+            "facebook": "fb.com/event",
+            "website": "easy-event.com"
         },
         "location": {
-            "place": "Đại học Bách Khoa Hà Nội",
-            "address": "1 Đại Cồ Việt, Bách Khoa, Hai Bà Trưng, Hà Nội",
+            "place": "Easy-Event Building",
+            "address": "Hanoi",
             "latitude": 21.021916,
             "longitude": 105.7840494
         },
         "category": [
-            "5daef1080e604dd62340ef97"
+            <categoryId>
         ],
-        "_id": "5daeec120e604dd62340ef8a",
-        "name": "Google I/O Extended Hanoi 2020",
-        "description": "Google IO 2020 features around 80 sessions, more than 3,000 developers, and over 100 demonstrations from developers showcasing their technologies. Talk shop with engineers building the next generation of web, mobile, and enterprise applications.",
+        "_id": <eventId>,
+        "name": "Easy Event",
+        "description": "Easy Event",
         "start_time": "2020-05-18T16:00:00.000Z",
         "end_time": "2020-05-19T16:00:00.000Z"
     }
