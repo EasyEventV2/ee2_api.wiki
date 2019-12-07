@@ -45,3 +45,57 @@
 ## 2. Get Guests list by EventId
 
 **Endpoint:** `GET 'events/{eventId}/guests`
+
+**Parameter:**
+  - `p: Number` (page for pagination)'
+**Header:**
+
+|Key|Value|
+|-|-|
+|Content-type|application/json|
+|Authorization|Bearer {token}|
+
+**Response Data:**
+
+|Code|Description|
+|-|-|
+|200|Return guests list of an event that matches given Id|
+
+*Example response body:*
+```
+{
+    "data": {
+        "totalPages": 1,
+        "currentPage": 1,
+        "itemsPerPage": 10,
+        "totalItems": 2,
+        "listItems": [
+            {
+                "info": {
+                    "phone_number": "+84123456789,
+                    "gender": "male",
+                    "major": "IT",
+                    "something": "answer"
+                },
+                "status": {
+                    "email_verified": true,
+                    "ticket_approved": false
+                },
+                "ticket": {
+                    "code": null,
+                    "issue_at": null,
+                    "checkin_at": null
+                },
+                "user": null,
+                "_id": <guestId>,
+                "event": <eventId>,
+                "email": <guestEmail>"
+            },
+            {
+                ...
+            }
+        ]
+    }
+}
+```
+
