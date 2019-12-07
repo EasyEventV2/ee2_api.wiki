@@ -31,6 +31,9 @@
 
 **Endpoint:** `GET /users/{userId}/events`
 
+**Parameters:**
+  - `p: Number` (page for pagination)
+
 **Header:**
 
 |Key|Value|
