@@ -41,3 +41,7 @@
     }
 }
 ```
+
+## 2. Get Guests list by EventId
+
+**Endpoint:** `GET 'events/{eventId}/guests`
