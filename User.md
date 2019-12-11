@@ -91,4 +91,14 @@
 |Content-type|application/json|
 
 **Body:**
-
+```
+{
+	"userInfo": {
+		"username":<username>,
+		"email": <email>,
+		"password": <password>,
+		"fullName": <full_name>,
+		"phoneNumber": <phone_number>
+	}
+}
+```
