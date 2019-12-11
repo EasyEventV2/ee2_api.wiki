@@ -79,3 +79,16 @@
     }
 }
 ```
+
+## 3. Sign up
+
+**End point:** `POST /users`
+
+**Header:** 
+
+|Key|Value|
+|-|-|
+|Content-type|application/json|
+
+**Body:**
+
