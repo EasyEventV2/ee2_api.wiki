@@ -36,7 +36,7 @@
 |-|-|-|-|
 |40901|Given email has been verified|`This email is already verified`|None|
 |40902|Guest email has been registered|`This email is already registered with this event`|None|
-|40903|Guest has been approved before|`This ticket is already approved with this event`|Nonde|
+|40903|Guest has been approved before|`This ticket is already approved with this event`|None|
 |40904|Ticket has been checked in|`This ticket is already checked in with this event`|None|
 |40905|Username has been already taken by another user|`Username has been taken`|None|
 |40906|Email has been taken by another user|`Email has been taken`|None|
