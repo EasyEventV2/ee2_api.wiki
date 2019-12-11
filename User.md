@@ -113,16 +113,8 @@
 ```
 {
     "data": {
-        "savedUser": {
-            "_id": <uid>,
-            "username": <username>,
-            "password_hashed": <passwordHashed>,
-            "email": <email>,
-            "email_verified": false, (default)
-            "phone_number": <phoneNumber>,
-            "full_name": <fullName>,
-            "account_type": "normal" (default)
-        }
+        "userId": <uid>,
+        "token": <token>
     }
 }
 ```
