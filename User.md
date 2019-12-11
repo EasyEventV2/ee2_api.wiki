@@ -102,3 +102,27 @@
 	}
 }
 ```
+
+**Response Data:**
+
+|Code|Description|
+|-|-|
+|200|Return new user that has been created <br/> with default account type is normal|
+
+  *Example response body*
+```
+{
+    "data": {
+        "savedUser": {
+            "_id": <uid>,
+            "username": <username>,
+            "password_hashed": <passwordHashed>,
+            "email": <email>,
+            "email_verified": false, (default)
+            "phone_number": <phoneNumber>,
+            "full_name": <fullName>,
+            "account_type": "normal" (default)
+        }
+    }
+}
+```
