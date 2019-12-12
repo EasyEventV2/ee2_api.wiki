@@ -19,7 +19,40 @@
 
 *Example response body:*
 ```
+{
+    {
+    "data": {
+        "totalPages": 1,
+        "currentPage": 1,
+        "itemsPerPage": 20,
+        "totalItems": 5,
+        "listItems": [
+            {
+                "category": [
+                    {
+                        "_id": <category_id>,
+                        "value": <category_name>
+                    }
+                ],
+                "_id": <event_id>",
+                "name": <event_name>,
+                "start_time": <{Timestamp} start_time>,
+                "end_time": <{Timestamp} end_time>
+            },
+            {
+                ...
+            },
+            {
+            },
+            {
+            },
+            {
+            }
+        ]
+    }
+}
 
+}
 ```
 
 ## 2. Get details of an event
