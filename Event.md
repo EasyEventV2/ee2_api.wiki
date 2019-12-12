@@ -1,4 +1,28 @@
-## 1. Get details of an event
+## 1. Get list of public events
+
+**Endpoint:** `GET /events`
+
+**Parameter:**
+  - `p=<Number>` (pagination)
+
+**Header:**
+
+|Key|Value|
+|-|-|
+|Content-type|application/json|
+
+**Response Data:**
+
+|Code|Description|
+|-|-|
+|200|Return list of all public events|
+
+*Example response body:*
+```
+
+```
+
+## 2. Get details of an event
 
 **Endpoint:** `GET /events/{eventId}`
 
@@ -42,7 +66,7 @@
 }
 ```
 
-## 2. Get Guests list by EventId
+## 3. Get Guests list by EventId
 
 **Endpoint:** `GET 'events/{eventId}/guests`
 
