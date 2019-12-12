@@ -6,7 +6,7 @@
 |40001|This error occurs when a guest logs in with invalid username|`Invalid Username`|None|
 |40002|This error occurs when a guest logs in with invalid username|`Invalid Password`|None|
 |40003|Input email is not valid because of wrong format|`Email is not valid`|None|
-|40004|Unkown action for a route|`Unknown specified action`|Accepted actions: `{ accepted: ['verify', 'approve', 'checkin'] }`|
+|40004|Unkown action for a route|`Unknown specified action`|`{ accepted: ['verify', 'approve', 'checkin'] }`|
 ## 2. Error 401: Unauthorized
 
 |Code|Description|Message|Data|
