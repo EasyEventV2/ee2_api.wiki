@@ -20,7 +20,6 @@
 *Example response body:*
 ```
 {
-    {
     "data": {
         "totalPages": 1,
         "currentPage": 1,
@@ -42,16 +41,8 @@
             {
                 ...
             },
-            {
-            },
-            {
-            },
-            {
-            }
         ]
     }
-}
-
 }
 ```
 
