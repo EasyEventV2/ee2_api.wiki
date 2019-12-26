@@ -31,5 +31,27 @@
 
 *Example response body:*
 ```
-Updating...
+{
+    "data": {
+        "savedGuest": {
+            "ticket": {
+                "code": null,
+                "issue_at": null,
+                "checkin_at": null
+            },
+            "user": <userId or null>,
+            "_id": <guestId>,
+            "event": <eventId>,
+            "email": <email>,
+            "info": {
+                "gender": <gender>,
+                "major": <major>,
+                "something": <something>
+            },
+            "status": {
+                "email_verified": <true if user verified account, false by default>
+                "ticket_approved": false
+            }
+        }
+    }
 ```
