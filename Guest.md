@@ -9,38 +9,27 @@
 |Content-type|application/json|
 
 **Body:**
+```
+{
+	"userId": <userId if user logged in or null>,
+	"guestInfo": 
+	{
+		"email": <userEmail or guestEmail>,
+		"phone_number": <phone number>,
+		"gender": <gender>,
+		"major": <major>,
+		"something": <something>
+	}
+}
+```
 
 **Response Data:**
 
 |Code|Description|
 |-|-|
-|200|Return list of all public events|
+|200|Saved Guest with info|
 
 *Example response body:*
 ```
-{
-    "data": {
-        "totalPages": 1,
-        "currentPage": 1,
-        "itemsPerPage": 20,
-        "totalItems": 5,
-        "listItems": [
-            {
-                "category": [
-                    {
-                        "_id": <category_id>,
-                        "value": <category_name>
-                    }
-                ],
-                "_id": <event_id>",
-                "name": <event_name>,
-                "start_time": <{Timestamp} start_time>,
-                "end_time": <{Timestamp} end_time>
-            },
-            {
-                ...
-            },
-        ]
-    }
-}
+Updating...
 ```
