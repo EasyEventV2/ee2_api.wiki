@@ -18,7 +18,7 @@
 		"phone_number": <phone number>,
 		"gender": <gender>,
 		"major": <major>,
-		"something": <something>
+		"answer": <something>
 	}
 }
 ```
@@ -45,7 +45,7 @@
             "info": {
                 "gender": <gender>,
                 "major": <major>,
-                "something": <something>
+                "answer": <something>
             },
             "status": {
                 "email_verified": <true if user verified account, false by default>
@@ -79,7 +79,7 @@
         "info": {
             "gender": <gender>,
             "major": <major>,
-            "something": <something>
+            "answer": <something>
         },
         "status": {
             "email_verified": <{Boolean} email verified status>,
@@ -139,7 +139,7 @@
             "info": {
                 "gender": <gender>,
                 "major": <major>,
-                "something": <something>
+                "answer": <something>
             },
             "status": {
                 "email_verified": true
