@@ -18,7 +18,7 @@
 		"phone_number": <phone number>,
 		"gender": <gender>,
 		"major": <major>,
-		"answer": <something>
+		"answer": <{Object}>
 	}
 }
 ```
